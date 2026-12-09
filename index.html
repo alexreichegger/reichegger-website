@@ -31,7 +31,7 @@
                     colors: {
                         brand: {
                             black: '#111111',
-                            gold: '#C5A059',
+                            gold: '#69705A',
                             offWhite: '#F9F9F9',
                         }
                     }
@@ -44,15 +44,15 @@
         .marquee-container { overflow: hidden; white-space: nowrap; }
         .marquee-content { display: inline-block; animation: marquee 40s linear infinite; }
         @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
-        ::selection { background-color: #C5A059; color: #000; }
-        .lang-btn.active { font-weight: 700; color: #C5A059; text-decoration: underline; }
+        ::selection { background-color: #69705A; color: #000; }
+        .lang-btn.active { font-weight: 700; color: #69705A; text-decoration: underline; }
         .logo-fallback { font-family: 'Space Grotesk', sans-serif; font-weight: 700; letter-spacing: 0.12em; }
         .view-section { display: none; animation: fadeIn 0.5s ease-out; }
         .view-section.active { display: block; }
         @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
         .contact-link { display: inline-flex; align-items: center; min-height: 44px; color: inherit; transition: color .2s; }
-        .contact-link:hover, .bank-link:hover { color: #8a692e; text-decoration: underline; text-underline-offset: 4px; }
-        .contact-link:focus-visible, .bank-link:focus-visible, .bank-copy:focus-visible { outline: 2px solid #C5A059; outline-offset: 4px; }
+        .contact-link:hover, .bank-link:hover { color: #69705A; text-decoration: underline; text-underline-offset: 4px; }
+        .contact-link:focus-visible, .bank-link:focus-visible, .bank-copy:focus-visible { outline: 2px solid #69705A; outline-offset: 4px; }
         .bank-link { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; transition: color .2s; }
         #bank-heading:focus { outline: none; }
         .bank-contact-row .bank-link { min-height: 48px; }
@@ -65,8 +65,8 @@
         .bank-iban { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
         .bank-iban-value { font-variant-numeric: tabular-nums; }
         .bank-iban-value span { display: inline-block; }
-        .bank-copy { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 8px 12px; border: 1px solid #C5A059; background: transparent; color: #111; font-family: 'Space Grotesk', sans-serif; font-size: 12px; font-weight: 600; line-height: 1.4; text-transform: uppercase; letter-spacing: .06em; cursor: pointer; transition: background .2s, border-color .2s; }
-        .bank-copy:hover { background: #C5A0591a; border-color: #111; }
+        .bank-copy { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 8px 12px; border: 1px solid #69705A; background: transparent; color: #111; font-family: 'Space Grotesk', sans-serif; font-size: 12px; font-weight: 600; line-height: 1.4; text-transform: uppercase; letter-spacing: .06em; cursor: pointer; transition: background .2s, border-color .2s; }
+        .bank-copy:hover { background: #69705A1a; border-color: #111; }
         .bank-copy i { font-size: 13px; }
         .bank-status:empty { display: none; }
         .bank-status { min-height: 24px; margin-top: 8px; font-size: 14px; }
@@ -163,9 +163,17 @@
 <meta property="og:site_name" content="REICHEGGER">
 <style id="age-notice-styles">
 footer .age-notice{display:flex;align-items:flex-start;gap:16px;padding:24px 48px;border-top:1px solid #ffffff24;background:#111111;color:#cccccc;font:400 13px/1.7 Inter,Arial,sans-serif}
-footer .age-notice .age-mark{flex:0 0 auto;color:#C5A059;font:500 18px/1.25 'Space Grotesk',Arial,sans-serif}
+footer .age-notice .age-mark{flex:0 0 auto;color:#69705A;font:500 18px/1.25 'Space Grotesk',Arial,sans-serif}
 footer .age-notice p{margin:0;font:inherit;color:inherit;min-width:0}
 @media(max-width:767px){footer .age-notice{padding:22px 24px;gap:14px}}
+</style>
+<style id="current-muted-olive-styles">
+/* Muted olive accents with readable text on light and dark backgrounds. */
+.text-brand-gold{color:#69705A}
+.bg-brand-black.text-brand-gold,.bg-brand-black .text-brand-gold,footer .age-notice .age-mark{color:#B3BAA2}
+.bg-brand-gold{color:#fff}
+[class*="hover:bg-brand-gold"]:hover{color:#fff!important}
+::selection{background:#69705A;color:#fff}
 </style>
 </head>
 <body class="font-sans text-brand-black bg-brand-offWhite antialiased">
