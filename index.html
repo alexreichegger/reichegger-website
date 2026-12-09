@@ -161,6 +161,12 @@
     <meta name="twitter:image" content="https://www.reichegger.it/reichegger-search-logo.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"REICHEGGER","alternateName":"Reichegger","url":"https://www.reichegger.it/"}</script>
 <meta property="og:site_name" content="REICHEGGER">
+<style id="age-notice-styles">
+footer .age-notice{display:flex;align-items:flex-start;gap:16px;padding:24px 48px;border-top:1px solid #ffffff24;background:#111111;color:#cccccc;font:400 13px/1.7 Inter,Arial,sans-serif}
+footer .age-notice .age-mark{flex:0 0 auto;color:#C5A059;font:500 18px/1.25 'Space Grotesk',Arial,sans-serif}
+footer .age-notice p{margin:0;font:inherit;color:inherit;min-width:0}
+@media(max-width:767px){footer .age-notice{padding:22px 24px;gap:14px}}
+</style>
 </head>
 <body class="font-sans text-brand-black bg-brand-offWhite antialiased">
 
@@ -439,7 +445,8 @@
                 <p class="mt-4 text-gray-600">© 2026 Reichegger GmbH Srl</p>
             </div>
         </div>
-    </footer>
+    <div class="age-notice" id="alcohol-age-notice"><span class="age-mark" aria-hidden="true">18+</span><p data-i18n="age_notice">Vendita di bevande alcoliche vietata ai minori di 18 anni.</p></div>
+</footer>
 
     <script>
         function showView(id) {
@@ -556,7 +563,10 @@
             }
         };
 
-        function setLanguage(lang) {
+        translations.de.age_notice = "Kein Verkauf von alkoholischen Getränken an Personen unter 18 Jahren.";
+translations.it.age_notice = "Vendita di bevande alcoliche vietata ai minori di 18 anni.";
+translations.en.age_notice = "Alcoholic beverages are not sold to anyone under 18.";
+function setLanguage(lang) {
             if (!Object.prototype.hasOwnProperty.call(translations, lang)) return;
             try { localStorage.setItem('reichegger-language', lang); } catch (_) {}
             document.documentElement.lang = lang;
